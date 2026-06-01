@@ -1,0 +1,29 @@
+{
+  "name": "anchora-sdk",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "10": "node src/examples/10-keys-management.js",
+    "01": "node src/examples/01-anchor-basic.js",
+    "02": "node src/examples/02-anchor-hash-only.js",
+    "03": "node src/examples/03-anchor-encrypted.js",
+    "04": "node src/examples/04-anchor-batch.js",
+    "05": "node src/examples/05-file-anchor.js",
+    "06": "node src/examples/06-records-crud.js",
+    "07": "node src/examples/07-batches.js",
+    "08": "node src/examples/08-webhooks-analytics.js",
+    "09": "node src/examples/09-local-utilities.js",
+    "11": "node src/examples/11-field-encryption.js",
+    "12": "node src/examples/12-keys-full-lifecycle.js",
+    "utilities": "node src/examples/09-local-utilities.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@anchora/sdk": "^2.4.0",
+    "dotenv": "^17.4.2"
+  }
+}
